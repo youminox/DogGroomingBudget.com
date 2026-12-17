@@ -1,0 +1,142 @@
+{
+  "id": 120,
+  "slug": "puppy-first-year-grooming-budget-and-timeline",
+  "type": "informational",
+  "cluster": "salon-costs-and-diy-savings",
+  "primaryKeyword": "puppy first grooming cost and age",
+  "secondaryKeywords": [
+    "when can a puppy get groomed after vaccines",
+    "puppy intro bath package price",
+    "first year grooming budget",
+    "building salon confidence"
+  ],
+  "title": "Puppy's First-Year Grooming Budget & Age Timeline",
+  "h1": "Puppy's First-Year Grooming Budget & Age Timeline (12 Weeks to 12 Months)",
+  "metaDescription": "From 12-week post-rabies intro baths ($30–$50) to the first full haircut at 5 months, budget every first-year visit and prevent grooming fear.",
+  "quickAnswer": "Most US grooming salons welcome puppies at 12 to 16 weeks old once core DHPP and rabies vaccinations are cleared—typically two weeks after final puppy shots. Expect $25–$50 for early puppy intro baths and $55–$145 for full adult-coat trims starting around 5 to 6 months, putting your puppy's realistic first-year salon budget between $380 and $950 depending on breed coat.",
+  "keyTakeaways": [
+    "Never wait until 7 months old for a Doodle or Poodle's first salon visit—adult coat transition mats lock in tight around month six.",
+    "Puppy intro packages ($25–$50) focus on warm baths, gentle dryer noise, face trims, and sanitary tidies rather than scary full shaves.",
+    "Start free 3-minute home desensitization at 8 weeks using an Aquapaw Slow Treater Lick Mat and tearless Earthbath Ultra-Mild Puppy Shampoo.",
+    "Expect a double-cost coat transition spike between months 6 and 10 when puppy fluff sheds straight into adult curls."
+  ],
+  "author": "DogGroomingBudget Editorial Team",
+  "readTimeMinutes": 5,
+  "wordCount": 1003,
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "requiresImage": false,
+  "heroImage": null,
+  "heroAlt": null,
+  "amazonBrandsModels": [
+    "Earthbath Ultra-Mild Puppy Shampoo",
+    "Aquapaw Slow Treater Silicone Lick Mat"
+  ],
+  "dataTable": {
+    "caption": "Puppy First-Year Grooming Timeline & US Cost Estimate (Months 2 to 12)",
+    "headers": [
+      "Puppy Age Stage",
+      "Recommended Service",
+      "Typical US Cost",
+      "Primary Goal"
+    ],
+    "rows": [
+      [
+        "8–12 Weeks (pre-full vaccines)",
+        "Home warm wash + paw/ear touch play",
+        "$20–$30 one-time gear",
+        "Zero-fear acclimation with tearless shampoo"
+      ],
+      [
+        "12–16 Weeks (post-vaccine clearance)",
+        "Salon Puppy Intro Bath & Mini-Tidy",
+        "$25–$50 per visit",
+        "Eye trim, paw pads, nails & gentle blow-dry"
+      ],
+      [
+        "4–5 Months",
+        "Second Intro Trim (or light scissor shape)",
+        "$40–$70",
+        "Build table manners before coat thickens"
+      ],
+      [
+        "5.5–7 Months",
+        "First Full Adult-Style Haircut / Deshed",
+        "$65–$145+",
+        "Manage dense puppy-to-adult coat transition"
+      ],
+      [
+        "8–12 Months (every 5–8 wks)",
+        "Routine adult schedule (3–4 visits)",
+        "$200–$520 total",
+        "Prevent coat-change matting & lock in habits"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "vaccine-timing-and-salon-age-rules",
+      "heading": "When Can a Puppy Safely Visit a Grooming Salon?",
+      "paragraphs": [
+        "Most reputable US brick-and-mortar and corporate salons require proof of DHPP boosters and rabies vaccination—often waiting 7 to 14 days after the 12-to-16-week final shot series before allowing puppies onto shared grooming tables. Because parvo and distemper linger stubbornly on damp floors, delaying salon drop-off until your vet clears immunity protects your puppy's life.",
+        "Wait too long after vaccine clearance, however, and you miss the golden socialization window. Booking an easy introductory visit around week 14 teaches your puppy that humming clippers, warm dryers, and gentle table restraint mean treats and praise rather than panic."
+      ],
+      "proTip": "Check mobile groomers if you want an earlier tidy at 10–12 weeks—many one-on-one mobile vans disinfect between driveways and accept puppies midway through booster rounds."
+    },
+    {
+      "id": "what-puppy-intro-packages-include",
+      "heading": "What a $25–$50 Puppy Intro Groom Actually Buys",
+      "paragraphs": [
+        "Do not ask a groomer for a full 1-hour teddy-bear haircut on day one. Quality puppy intro packages ($25 to $50) last just 35 to 45 minutes and deliberately stop before a tired puppy hits frustration. The stylist runs a warm bath with tearless soap, turns the force dryer on low speed from a safe distance, trims stray bangs blocking the eyes, shaves sanitary pads, and tips sharp needle nails.",
+        "Booking two spaced-out intro sessions between months three and five builds rock-solid confidence. Groomers routinely waive special-handling surcharges for adult dogs whose owners invested in calm early puppy lessons."
+      ],
+      "bullets": [
+        "Ask your salon if they offer discounted 'Puppy First Trim' packages—many chains and indie shops discount visits under 6 months by 25% to 40%.",
+        "Never drop off a starving or un-exercised puppy; take a brisk yard play session and potty walk right before check-in."
+      ]
+    },
+    {
+      "id": "home-desensitization-weeks-8-to-16",
+      "heading": "Zero-Fear Home Prep From Week 8 (Under $30)",
+      "paragraphs": [
+        "Between 8 and 14 weeks, you can handle gentle warm baths and positive paw conditioning safely at home. Keep an Aquapaw Slow Treater Silicone Lick Mat smeared with xylitol-free peanut butter or plain yogurt suctioned to the tub wall while rinsing gently with Earthbath Ultra-Mild Puppy Shampoo—its tearless cherry-almond cleanser cleans messy puppy paws without stinging eyes.",
+        "Three evenings a week during couch cuddles, lightly tap each nail tip with the back of a spoon or turn on an electric toothbrush near the collar so buzzing vibrations earn soft kibble rewards before your puppy ever hears real clippers."
+      ]
+    },
+    {
+      "id": "budgeting-the-6-month-coat-transition-spike",
+      "heading": "Budgeting Year One (And Surviving the 6–10 Month Coat Blow)",
+      "paragraphs": [
+        "First-year grooming spend depends heavily on coat genetics. Short-haired breeds like Labradors, Beagles, and French Bulldogs spend roughly $200 to $350 total in year one—mostly nails, ear checks, and occasional baths. Curly Doodles, Poodles, Shih Tzus, and double-coated Goldens average $450 to $950 across year one.",
+        "Watch out for the notorious coat-change spike around 6 to 9 months old. As soft baby fluff sheds outward while dense adult curls or undercoat push in behind it, coats mat almost overnight. Budget an extra brushing session every 48 hours—or consider a $165 corded clipper setup by month eight to transition half of year two's trims home."
+      ],
+      "proTip": "During months 6 through 9, keep long-haired puppies in a breezy 1/2-inch trim rather than heavy show fluff—shorter hair prevents painful transition matting while adult coat grows in."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How old does a puppy have to be for its first full haircut?",
+      "answer": "Most groomers start light face, paw, and sanitary trims at 12 to 16 weeks, then wait until 5 to 6 months old for a puppy's first full-body clipper and scissor haircut once patience and stamina improve."
+    },
+    {
+      "question": "Why did my 7-month-old Goldendoodle get shaved short at its first haircut?",
+      "answer": "Around 6 to 8 months old, soft puppy fur sheds straight into adult curls and traps tightly into skin-level felt mats. Skipping brush-outs or delaying the first salon visit until 7 months frequently leaves a humane #10 comfort shave as the safest option."
+    },
+    {
+      "question": "Can I bathe an 8-week-old puppy at home before its shots are done?",
+      "answer": "Yes—warm indoor sink or tub baths with tearless puppy shampoo are completely safe once your puppy settles in, provided you keep the room warm, avoid chilling, and towel/dry thoroughly afterward."
+    },
+    {
+      "question": "Should I tip on a discounted $30 puppy intro bath?",
+      "answer": "Yes—tipping $8 to $10 on a $30 puppy intro session is thoughtful because squirmy, untrained puppies actually take slower, gentler patience than calm adult dogs."
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-complete-diy-dog-grooming-setup-under-100",
+    "best-salon-grade-home-dog-grooming-setup-under-500",
+    "average-dog-grooming-cost-usa-by-size-and-coat",
+    "high-velocity-dog-dryer-vs-human-hair-dryer"
+  ]
+}
