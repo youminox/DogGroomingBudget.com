@@ -63,6 +63,7 @@ export async function GET(
           priority: "0.85",
         };
       }),
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: "2026-12-22", changefreq: "monthly", priority: "0.7" },
       { loc: `${SITE_URL}/about/`, lastmod: "2026-12-16", changefreq: "monthly", priority: "0.5" },
       { loc: `${SITE_URL}/affiliate-disclosure/`, lastmod: "2026-12-16", changefreq: "yearly", priority: "0.3" },
       { loc: `${SITE_URL}/privacy-policy/`, lastmod: "2026-12-16", changefreq: "yearly", priority: "0.3" },

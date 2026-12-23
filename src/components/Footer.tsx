@@ -62,6 +62,11 @@ export default function Footer() {
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-white/80">
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-[#B6ECC0] transition-colors">
+                  Website Ownership
+                </Link>
+              </li>
+              <li>
                 <Link href="/about/" className="hover:text-[#B6ECC0] transition-colors">
                   About & Methodology
                 </Link>
@@ -90,14 +95,26 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-6 text-xs text-white/65 sm:flex-row sm:items-center">
-          <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN}. Operated by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}). Contact:{" "}
-            <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
-              {LEGAL_OWNER.email}
-            </a>
-          </p>
-          <p>Informational & equipment research only — consult a licensed veterinarian for medical skin issues.</p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-6 text-xs text-white/70 sm:flex-row sm:items-center">
+          <div className="space-y-1">
+            <p className="text-white/90">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-[#B6ECC0] underline decoration-[#B6ECC0]/50 underline-offset-4 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="text-white/60">
+              © {new Date().getFullYear()} {SITE_DOMAIN} ({LEGAL_OWNER.location}) · Contact:{" "}
+              <a href="mailto:info@charlielingan.com" className="underline hover:text-white">
+                {LEGAL_OWNER.email}
+              </a>
+            </p>
+          </div>
+          <p className="text-white/65">Informational & equipment research only — consult a licensed veterinarian for medical skin issues.</p>
         </div>
       </div>
     </footer>
