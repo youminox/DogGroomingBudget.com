@@ -345,7 +345,7 @@ export default function HomePage() {
               ],
               [
                 "Transparent Affiliate Model",
-                "No brand pays for placement. Outbound Amazon links carry rel='nofollow sponsored' and never increase the price you pay.",
+                "No brand pays for placement. Outbound Amazon affiliate links never increase the price you pay.",
               ],
             ].map(([title, body]) => (
               <div
