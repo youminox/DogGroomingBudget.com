@@ -6,18 +6,20 @@ import { LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
 const CANONICAL = `${SITE_URL}/carlos-eden-lingan-borja/`;
 
 export const metadata: Metadata = {
-  title: "Carlos Eden Lingan Borja (Charlie Lingan) — Website Owner & Editorial Director",
+  title:
+    "Carlos Eden Lingan Borja (Charlie Lingan) — Owner & Publisher of DogGroomingBudget.com",
   description:
-    "Official ownership and E-E-A-T transparency profile for DogGroomingBudget.com, owned by CARLOS EDEN LINGAN BORJA (Charlie Lingan). Mission, business trajectory, and verified editorial contact.",
+    "Official ownership disclosure and E-E-A-T publisher profile for DogGroomingBudget.com, owned by CARLOS EDEN LINGAN BORJA (Charlie Lingan), covering US dog grooming cost benchmarks, business background, and direct contact.",
   alternates: { canonical: CANONICAL },
   openGraph: {
     type: "profile",
     locale: "en_US",
     url: CANONICAL,
     siteName: SITE_DOMAIN,
-    title: "Carlos Eden Lingan Borja (Charlie Lingan) — Owner of DogGroomingBudget.com",
+    title:
+      "Carlos Eden Lingan Borja (Charlie Lingan) — Owner of DogGroomingBudget.com",
     description:
-      "Meet the legal owner and editorial director behind DogGroomingBudget.com, our dog grooming cost calculator, and independent DIY home grooming equipment research.",
+      "Verified owner profile for DogGroomingBudget.com, detailing editorial responsibility for US dog grooming calculators, DIY clipper research, and commercial transparency.",
   },
 };
 
@@ -44,7 +46,7 @@ const profileSchema = {
     sameAs: ["https://charlielingan.com"],
     jobTitle: "Founder, Legal Owner & Editorial Director",
     description:
-      "Digital entrepreneur and publisher behind consumer-focused cost calculators and practical buying guides including DogGroomingBudget.com.",
+      "Digital entrepreneur and publisher directing DogGroomingBudget.com, an independent US dog grooming cost calculator and home coat-care equipment guide.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Lima",
@@ -81,32 +83,37 @@ export default function CarlosEdenLinganBorjaPage() {
           />
           <div className="relative max-w-3xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#B6ECC0]/30 bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.14em] text-[#B6ECC0]">
-              Official Ownership &amp; E-E-A-T Disclosure
+              DogGroomingBudget.com · Publisher Accountability
             </span>
             <h1 className="mt-4 font-display text-3xl leading-tight text-white sm:text-5xl">
               CARLOS EDEN LINGAN BORJA
             </h1>
-            <p className="mt-2 text-lg font-semibold text-[#B6ECC0] sm:text-xl">
-              Better known as Charlie Lingan
-            </p>
+            <div className="mt-2 text-lg font-semibold text-[#B6ECC0] sm:text-xl">
+              Better known as Charlie Lingan — Owner of {SITE_DOMAIN}
+            </div>
             <p className="mt-4 text-sm leading-relaxed text-white/85 sm:text-base">
-              Founder, legal owner, and editorial director of{" "}
-              <strong className="text-white">{SITE_DOMAIN}</strong>. This page
-              provides clear, verifiable accountability for dog owners,{" "}
-              <strong className="text-white">Google AdSense</strong>, the{" "}
+              This disclosure confirms that{" "}
+              <strong className="text-white">doggroomingbudget.com</strong> is
+              founded, legally owned, and editorially directed by{" "}
+              <strong className="text-white">
+                CARLOS EDEN LINGAN BORJA, better known as Charlie Lingan
+              </strong>
+              . Every grooming cost guide, breed budget worksheet, and home
+              equipment breakdown is published in full alignment with{" "}
+              <strong className="text-white">Google AdSense</strong> publisher
+              transparency, the{" "}
               <strong className="text-white">
                 Amazon Associates Operating Agreement
               </strong>
               , and Google&apos;s{" "}
-              <strong className="text-white">E-E-A-T</strong> content quality
-              standards.
+              <strong className="text-white">E-E-A-T</strong> quality framework.
             </p>
           </div>
 
           <div className="relative mt-7 grid gap-3 border-t border-white/15 pt-6 text-xs sm:grid-cols-3">
             <div className="rounded-2xl bg-white/[0.07] px-4 py-3">
               <span className="block font-bold uppercase tracking-wider text-[#B6ECC0]">
-                Legal Publisher
+                Legal Owner
               </span>
               <span className="mt-1 block text-sm font-semibold text-white">
                 CARLOS EDEN LINGAN BORJA
@@ -114,7 +121,7 @@ export default function CarlosEdenLinganBorjaPage() {
             </div>
             <div className="rounded-2xl bg-white/[0.07] px-4 py-3">
               <span className="block font-bold uppercase tracking-wider text-[#B6ECC0]">
-                Editorial Base
+                Operating Base
               </span>
               <span className="mt-1 block text-sm font-semibold text-white">
                 {LEGAL_OWNER.location}
@@ -122,7 +129,7 @@ export default function CarlosEdenLinganBorjaPage() {
             </div>
             <div className="rounded-2xl bg-white/[0.07] px-4 py-3">
               <span className="block font-bold uppercase tracking-wider text-[#B6ECC0]">
-                Verified Email
+                Direct Editorial Desk
               </span>
               <a
                 href="mailto:info@charlielingan.com"
@@ -136,62 +143,64 @@ export default function CarlosEdenLinganBorjaPage() {
 
         {/* Section 1: Authentic Niche Purpose */}
         <section className="rounded-3xl border border-[#cfead2] bg-white p-7 sm:p-10">
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
-            Why We Built {SITE_DOMAIN}
-          </p>
+          <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
+            Niche Purpose · Canine Grooming Economics
+          </span>
           <h2 className="mt-2 font-display text-2xl text-[#1a3d1a] sm:text-3xl">
-            Honest Dog Grooming Cost Math &amp; Practical Home-Kit Research
+            Why DogGroomingBudget.com Breaks Down US Salon Bills &amp; Home
+            Grooming Math
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-[#374151] sm:text-base">
             <p>
-              Professional dog grooming bills across the United States have
-              climbed steeply—especially for high-maintenance coats like
-              Goldendoodles, Poodles, Shih Tzus, Golden Retrievers, and heavy
-              double-coated Huskies. Between base salon appointments, 15%–20%
-              tipping, mobile van convenience fees, and unexpected dematting
-              surcharges, many families spend{" "}
-              <strong>$600 to $1,500+ per year</strong> without realizing where
-              their budget goes.
+              Dog owners across the United States are routinely caught off guard
+              when an innocent puppy trim turns into a recurring four-figure
+              annual expense. Coat-intensive breeds such as Goldendoodles,
+              Standard Poodles, Bichons, Shih Tzus, Golden Retrievers, and
+              dense-coated Siberian Huskies frequently require appointments
+              every four to eight weeks—and once salon base tiers, mobile van
+              trip charges, 18%–20% tips, and surprise dematting fees stack up,
+              annual outlays quickly land between{" "}
+              <strong>$650 and $1,600 per dog</strong>.
             </p>
             <p>
-              <strong>{SITE_DOMAIN}</strong> was created to give pet owners
-              clear numbers before they book another visit or buy an
-              underpowered trimmer. Our interactive budget calculator,
-              breed-specific coat schedules, and technical equipment comparisons
-              help readers evaluate real motor speeds, detachable A5 blades,
-              high-velocity dryers, sturdy tables, and diluted gallon shampoo
-              economics—so they can confidently choose full salon care, a smart
-              hybrid routine, or reliable DIY grooming at home while keeping
-              their dog comfortable and safe.
+              <strong>{SITE_DOMAIN}</strong> exists to replace guesswork with
+              clear household math and hardware literacy. From our interactive
+              annual grooming calculator to breed-by-breed coat calendars and
+              technical comparisons of rotary A5 clippers, forced-air velocity
+              dryers, sturdy grooming tables, and 16:1 or 32:1 shampoo gallon
+              concentrates, every page helps pet parents weigh full-service
+              salons against hybrid or DIY home setups—saving money without ever
+              compromising canine skin safety or coat health.
             </p>
           </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
             <div className="rounded-2xl border border-[#cfead2] bg-[#EFFDF0] p-4">
-              <p className="font-display text-lg text-[#1a3d1a]">
-                Breed-Level Budgets
-              </p>
+              <div className="font-display text-lg text-[#1a3d1a]">
+                Breed-Specific Schedules
+              </div>
               <p className="mt-1 text-xs leading-relaxed text-[#4b5563]">
-                Realistic 4-to-12-week salon cost projections tailored by coat
-                density, size, and regional US pricing tiers.
+                Regional US salon ranges calibrated by coat curl, undercoat
+                density, dog weight, and realistic 4-to-12-week visit intervals.
               </p>
             </div>
             <div className="rounded-2xl border border-[#cfead2] bg-[#EFFDF0] p-4">
-              <p className="font-display text-lg text-[#1a3d1a]">
-                Break-Even Clarity
-              </p>
+              <div className="font-display text-lg text-[#1a3d1a]">
+                DIY Payback Worksheets
+              </div>
               <p className="mt-1 text-xs leading-relaxed text-[#4b5563]">
-                Side-by-side ROI math showing how many skipped salon visits it
-                takes for durable clippers and dryers to pay for themselves.
+                Transparent break-even timelines showing exactly how many
+                avoided salon bookings cover a dependable clipper, dryer, and
+                table stack.
               </p>
             </div>
             <div className="rounded-2xl border border-[#cfead2] bg-[#EFFDF0] p-4">
-              <p className="font-display text-lg text-[#1a3d1a]">
-                Coat-Safe Guidance
-              </p>
+              <div className="font-display text-lg text-[#1a3d1a]">
+                Skin &amp; Coat Protection
+              </div>
               <p className="mt-1 text-xs leading-relaxed text-[#4b5563]">
-                Honest warnings on heat buildup, canine skin pH, and double-coat
-                preservation so cost savings never harm pet wellbeing.
+                Practical safeguards on blade temperature, canine pH-balanced
+                washes, and double-coat preservation so home care stays gentle.
               </p>
             </div>
           </div>
@@ -200,52 +209,55 @@ export default function CarlosEdenLinganBorjaPage() {
         {/* Section 2: Owner Identity + Business Trajectory Split */}
         <div className="grid gap-6 lg:grid-cols-2">
           <article className="rounded-3xl border border-[#cfead2] bg-white p-7 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
-              Ownership &amp; Editorial Standards
-            </p>
+            <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
+              Editorial Accountability
+            </span>
             <h2 className="mt-2 font-display text-2xl text-[#1a3d1a]">
-              Clear Accountability Behind Every Guide
+              Ownership &amp; Editorial Governance at DogGroomingBudget.com
             </h2>
             <div className="mt-4 space-y-3.5 text-sm leading-relaxed text-[#374151] sm:text-base">
               <p>
-                <strong>doggroomingbudget.com</strong> is wholly owned and
+                <strong>{SITE_DOMAIN}</strong> is independently owned and
                 managed by{" "}
                 <strong>
                   CARLOS EDEN LINGAN BORJA, better known as Charlie Lingan
                 </strong>
-                , who serves as founder, legal owner, and editorial director of
-                the publication.
+                , who holds direct legal responsibility and editorial oversight
+                for every grooming calculator formula, breed profile, and gear
+                comparison published on this domain.
               </p>
               <p>
-                Every cost benchmark, equipment comparison, and disclosure is
-                maintained with strict separation between editorial conclusions
-                and monetization. We clearly identify affiliate participation
-                in accordance with the{" "}
-                <strong>Amazon Associates Operating Agreement</strong>, uphold
-                publisher transparency required by{" "}
-                <strong>Google AdSense</strong>, and follow Google{" "}
-                <strong>E-E-A-T</strong> principles so readers always know who
-                stands behind the recommendations.
+                Our dog grooming recommendations follow strict editorial
+                independence: affiliate links to Amazon clippers, dryers, or
+                shampoos never dictate which model wins a category or how salon
+                break-even figures are modeled. All commercial disclosures
+                comply with the{" "}
+                <strong>Amazon Associates Operating Agreement</strong>,{" "}
+                <strong>Google AdSense</strong> content policies, and Google{" "}
+                <strong>E-E-A-T</strong> transparency benchmarks.
               </p>
             </div>
           </article>
 
           <article className="rounded-3xl border border-[#1a3d1a] bg-[#1a3d1a] p-7 text-white sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#B6ECC0]">
-              Business Trajectory
-            </p>
+            <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#B6ECC0]">
+              Entrepreneurial Track Record
+            </span>
             <h2 className="mt-2 font-display text-2xl text-white">
-              Digital Entrepreneur &amp; Builder of Established Brands
+              Commercial Brand Trajectory Supporting DogGroomingBudget.com
             </h2>
             <p className="mt-3.5 text-sm leading-relaxed text-white/80 sm:text-base">
-              {SITE_DOMAIN} reflects the practical, numbers-first approach of{" "}
-              <strong className="text-white">Charlie Lingan</strong> as a
-              digital entrepreneur and builder of established commercial
-              projects. His business trajectory includes recognized brands and
-              operating ventures such as{" "}
+              The structured cost-comparison methodology behind{" "}
+              <strong className="text-white">{SITE_DOMAIN}</strong> draws from{" "}
+              <strong className="text-white">Charlie Lingan&apos;s</strong>{" "}
+              broader work as a digital entrepreneur and builder of established
+              brands. Across his business career, he has developed and backed
+              operating commercial projects including{" "}
               <strong className="text-[#B6ECC0]">You Minox</strong>,{" "}
               <strong className="text-[#B6ECC0]">Venzzio</strong>, and{" "}
-              <strong className="text-[#B6ECC0]">Proflimsa</strong>.
+              <strong className="text-[#B6ECC0]">Proflimsa</strong>—bringing
+              operational discipline and real-world consumer scrutiny to every
+              pet-care budgeting guide published here.
             </p>
 
             <div className="mt-5 grid grid-cols-3 gap-2.5 text-center">
@@ -254,7 +266,7 @@ export default function CarlosEdenLinganBorjaPage() {
                   You Minox
                 </span>
                 <span className="mt-1 block text-[11px] text-[#B6ECC0]">
-                  Digital Ventures
+                  Digital Publishing
                 </span>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/[0.07] px-2.5 py-3.5">
@@ -262,7 +274,7 @@ export default function CarlosEdenLinganBorjaPage() {
                   Venzzio
                 </span>
                 <span className="mt-1 block text-[11px] text-[#B6ECC0]">
-                  Brand Building
+                  Brand Architecture
                 </span>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/[0.07] px-2.5 py-3.5">
@@ -270,7 +282,7 @@ export default function CarlosEdenLinganBorjaPage() {
                   Proflimsa
                 </span>
                 <span className="mt-1 block text-[11px] text-[#B6ECC0]">
-                  Business Operations
+                  Commercial Operations
                 </span>
               </div>
             </div>
@@ -280,19 +292,20 @@ export default function CarlosEdenLinganBorjaPage() {
         {/* Section 3: Single External Dofollow Link + Direct Official Contact */}
         <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
           <article className="rounded-3xl border border-[#cfead2] bg-[#E2F8E5] p-7 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1a3d1a]">
-              Publisher Portfolio
-            </p>
+            <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#1a3d1a]">
+              Founder Reference
+            </span>
             <h2 className="mt-2 font-display text-2xl text-[#1a3d1a]">
-              Learn More About the Founder
+              Exploring Charlie Lingan&apos;s Portfolio Beyond Dog Grooming
+              Budgets
             </h2>
             <p className="mt-3.5 text-sm leading-relaxed text-[#1f2937] sm:text-base">
-              Beyond dog grooming economics and DIY tool benchmarking, Carlos
-              Eden Lingan Borja develops consumer-focused web properties,
-              calculators, and independent review platforms across multiple
-              everyday niches. Readers, partners, and reviewers who want to
-              explore his broader background and active digital projects can
-              visit the{" "}
+              In addition to building breed grooming calculators and testing
+              cost-per-bath economics at <strong>{SITE_DOMAIN}</strong>, Carlos
+              Eden Lingan Borja oversees specialized consumer decision tools and
+              independent review publications across practical household niches.
+              Pet owners, editors, and compliance reviewers looking for his full
+              biographical background and active ventures can visit the{" "}
               <a
                 href="https://charlielingan.com"
                 className="font-bold text-[#1a3d1a] underline decoration-[#E86A10] decoration-2 underline-offset-4 hover:text-[#E86A10]"
@@ -330,21 +343,23 @@ export default function CarlosEdenLinganBorjaPage() {
           </article>
 
           <article className="rounded-3xl border border-[#cfead2] bg-white p-7 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
-              Direct Official Contact
-            </p>
+            <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#E86A10]">
+              Verified Contact Channel
+            </span>
             <h2 className="mt-2 font-display text-2xl text-[#1a3d1a]">
-              Questions, Corrections &amp; Inquiries
+              Send Grooming Rate Updates, Corrections &amp; Inquiries for{" "}
+              {SITE_DOMAIN}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#374151]">
-              Have a question about a breed budget, spotted an outdated clipper
-              spec or salon rate, or want to discuss an editorial or commercial
-              inquiry regarding <strong>{SITE_DOMAIN}</strong>? Reach out
-              directly:
+              Want to flag a local US salon price shift, suggest a breed coat
+              schedule, correct a clipper or velocity dryer specification, or
+              discuss a commercial inquiry with the publisher of{" "}
+              <strong>{SITE_DOMAIN}</strong>? Write directly to our official
+              inbox:
             </p>
             <div className="mt-4 rounded-2xl border border-[#cfead2] bg-[#EFFDF0] p-4">
               <span className="block text-[11px] font-bold uppercase tracking-wider text-[#4b5563]">
-                Official Email Address
+                Direct Owner &amp; Editorial Email
               </span>
               <a
                 href="mailto:info@charlielingan.com"
@@ -354,8 +369,10 @@ export default function CarlosEdenLinganBorjaPage() {
               </a>
             </div>
             <p className="mt-3 text-xs text-[#6b7280]">
-              Every message is reviewed by our editorial desk for factual
-              updates, partnership requests, and compliance questions.
+              Direct messages concerning DogGroomingBudget.com calculator data,
+              factual revisions, legal notices, or brand collaborations are
+              reviewed promptly by Carlos Eden Lingan Borja&apos;s editorial
+              team.
             </p>
           </article>
         </div>
